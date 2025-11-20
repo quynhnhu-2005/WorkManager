@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Blur-O-Matic</string>
+    <string name="blur_title">Select blur amount</string>
+    <string name="blur_lv_1">Blur level 1</string>
+    <string name="blur_lv_2">Blur level 2</string>
+    <string name="blur_lv_3">Blur level 3</string>
+    <string name="start">Start</string>
+    <string name="cancel_work">Cancel Work</string>
+    <string name="channel_name">Blur-O-Matic Notifications</string>
+    <string name="description_image">Picture of a cupcake</string>
+    <string name="description_blurred_image">Blurred image</string>
+    <string name="see_file">See File</string>
+</resources>

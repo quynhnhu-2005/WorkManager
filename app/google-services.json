@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398520168500",
+    "project_id": "mobile-project-852ef",
+    "storage_bucket": "mobile-project-852ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398520168500:android:2b89f1736deaa002e75a61",
+        "android_client_info": {
+          "package_name": "com.example.blur_o_matic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_tz3spp7gPWBD5XyljMNz3ignOAkGC8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
